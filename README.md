@@ -1,6 +1,6 @@
 # Fundamentals of SystemVerilog Assignments
 
-SystemVerilog practice assignments (`Assignment_10` to `Assignment_18`). Each assignment is in its own folder to keep source files and build outputs separate.
+SystemVerilog practice assignments. Each assignment is in its own folder to keep source files and build outputs separate.
 
 ## Tools & Environment
 
