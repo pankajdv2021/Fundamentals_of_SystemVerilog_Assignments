@@ -1,6 +1,6 @@
 # Fundamentals of SystemVerilog Assignments
 
-SystemVerilog practice assignments. Each assignment is in its own folder to keep source files and build outputs separate.
+SystemVerilog practice assignments (`Assignment_10` to `Assignment_18`). Each assignment is in its own folder to keep source files and build outputs separate.
 
 ## Tools & Environment
 
@@ -37,3 +37,9 @@ make help
 ```
 
 Generated files (`obj_dir`, `.fst` waveforms, and logs) are excluded via `.gitignore`.
+
+## Copyright
+
+Copyright (c) 2026 pankajdv2021. All rights reserved.
+
+This repository is public for viewing and reference only. Do not copy, modify, or reuse the code without permission.
